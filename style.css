@@ -1,0 +1,251 @@
+/* Body */
+ 
+body {
+    background-color: #fffdf5;
+    font-family: 'Work Sans', sans-serif;
+}
+ 
+/* Tipografia para titulos*/
+h1 {
+    font-family: 'Fraunces', serif;
+}
+ 
+h2 {
+    font-family: 'Fraunces', serif;
+    margin-top: 20px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+ 
+/* Card header */
+ 
+.card-header {
+    background-color: #364c84;
+    color: #fffdf5;
+}
+ 
+.card-body {
+    padding: 2rem 1.75rem;
+}
+ 
+/* CAUCE */
+.card-header h1 {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+ 
+/* Nav semanal */
+ 
+.nav-semana {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 28px;
+}
+ 
+#semanaAnterior,
+#semanaSiguiente {
+    border: none;
+    background: transparent;
+    color: #364c84;
+    font-size: 18px;
+}
+ 
+#burbujasSemana {
+    display: flex;
+    flex: 1;
+    gap: 4px;
+}
+ 
+.burbuja-dia {
+    flex: 1;
+    border: none;
+    background: transparent;
+    border-radius: 10px;
+    padding: 6px 0;
+    font-size: 11px;
+    color: #7688b0;
+    text-align: center;
+    cursor: pointer;
+}
+ 
+.burbuja-activa {
+    background-color: #95b1ee;
+    color: #364c84;
+    font-weight: 500;
+}
+ 
+/* Categorias */
+ 
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+ 
+.categoria {
+    border-radius: 999px;
+    padding: 7px 14px;
+    box-shadow: none;
+    outline: none;
+    position: relative;
+}
+ 
+.categoria:hover,
+.categoria:focus,
+.categoria:active {
+    box-shadow: none;
+    outline: none;
+}
+ 
+.tooltip-categoria {
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #364c84;
+    color: #fffdf5;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    pointer-events: none;
+    white-space: nowrap;
+}
+ 
+.categoria-domestica {
+    background-color: #95b1ee;
+    color: #364c84;
+}
+ 
+.categoria-meditacion {
+    background-color: #e7f1a8;
+    color: #364c84;
+}
+ 
+.categoria-proposito {
+    background-color: #364c84;
+    color: #fffdf5;
+}
+ 
+.categoria-estudio {
+    background-color: #95b1ee;
+    color: #364c84;
+}
+ 
+.categoria-entrenamiento {
+    background-color: #e7f1a8;
+    color: #364c84;
+}
+ 
+.categoria-social {
+    background-color: #95b1ee;
+    color: #364c84;
+}
+ 
+/* Formulario */
+ 
+.input-group {
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+ 
+/* Lista de tareas */
+ 
+#listaIntenciones {
+    margin-top: 12px;
+}
+ 
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    border-bottom: 1px solid #e5e0d3;
+    padding: 16px 4px;
+}
+ 
+.list-group-item small {
+    color: #7688b0;
+    font-size: 12px;
+    margin-left: 8px;
+    margin-right: auto;
+}
+ 
+.eliminar {
+    border: none;
+    background: transparent;
+    color: #e8b896;
+    font-size: 12px;
+    cursor: pointer;
+}
+ 
+.acciones-tarea {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+ 
+.completar {
+    border: 1.5px solid #364c84;
+    background: transparent;
+    color: #fffdf5;
+    font-size: 10px;
+    line-height: 1;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    flex-shrink: 0;
+}
+ 
+.completar-activo {
+    background-color: #95b1ee;
+    border-color: #95b1ee;
+    color: #364c84;
+}
+ 
+.tarea-completada {
+    text-decoration: line-through;
+    color: #7688b0;
+}
+ 
+/* Historial semanas anteriores */
+ 
+#btnHistorial {
+    border: none;
+    background: transparent;
+    color: #7688b0;
+    font-size: 12px;
+    text-decoration: underline;
+    margin-top: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+}
+ 
+.historial-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e0d3;
+    padding: 10px 4px;
+    font-size: 13px;
+}
+ 
+.historial-item small {
+    color: #7688b0;
+    font-size: 11px;
+}
+ 
+.historial-vacio {
+    font-size: 12px;
+    color: #7688b0;
+    margin-top: 10px;
+}
